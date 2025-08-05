@@ -5,7 +5,7 @@
 1. clone the repository to a location of your choosing using `git clone https://github.com/FlyingFaller/YoutubeMusicShuffler`
 2. In the reposity run `uv sync` to install the packages and python version.
 
-## Rquires:
+## Requires:
 * uv Python project manager found here: https://github.com/astral-sh/uv
 
 ## To use:
@@ -15,3 +15,4 @@
     3. In the Request Headers right click and 'copy value' of the Authorization and Cookie into the browser.json template
 2. Set the PLAYLIST_ID in main.py using the ID at the end of the playlist URL.
 3. Run main.py with desired shuffle and plotting settings.
+
